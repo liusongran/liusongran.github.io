@@ -1,0 +1,29 @@
+{
+  "schema_version": 1,
+  "schedule": {
+    "timezone": "Asia/Shanghai",
+    "time": "09:00",
+    "enabled": false
+  },
+  "last_successful_run": null,
+  "status": "setup",
+  "venues": [
+    "ATC",
+    "USENIX Security",
+    "NDSS",
+    "DATE",
+    "FAST",
+    "MobiSys",
+    "MobiCom",
+    "SenSys",
+    "RTSS",
+    "RTAS",
+    "EMSOFT",
+    "ASPLOS",
+    "EuroSys",
+    "SOSP",
+    "OSDI",
+    "DAC"
+  ],
+  "papers": []
+}
